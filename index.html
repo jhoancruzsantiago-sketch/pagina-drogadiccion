@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conciencia sobre la Drogadicción</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+color:#333;
+}
+
+header{
+background:linear-gradient(90deg,#8b0000,#cc0000);
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff4d4d;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+}
+
+h2{
+color:#b30000;
+}
+
+.comment-box{
+margin-top:20px;
+}
+
+textarea{
+width:100%;
+height:80px;
+padding:10px;
+}
+
+button{
+background:#b30000;
+color:white;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#800000;
+}
+
+.comment{
+background:#eee;
+padding:10px;
+margin-top:10px;
+border-radius:5px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>La Drogadicción</h1>
+<p>Informar para prevenir y ayudar</p>
+</header>
+
+<nav>
+<a href="#quees">¿Qué es?</a>
+<a href="#consecuencias">Consecuencias</a>
+<a href="#prevencion">Prevención</a>
+<a href="#comentarios">Comentarios</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="quees">
+<h2>¿Qué es la drogadicción?</h2>
+<p>
+La drogadicción es una enfermedad que provoca dependencia hacia sustancias que afectan el sistema nervioso.
+Puede alterar el comportamiento, la salud física y mental de una persona.
+</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Drug_abuse_icon.png">
+</div>
+
+<div class="card" id="consecuencias">
+<h2>Consecuencias</h2>
+
+<ul>
+<li>Problemas de salud física y mental</li>
+<li>Dificultades familiares y sociales</li>
+<li>Bajo rendimiento escolar o laboral</li>
+<li>Riesgo de adicción severa</li>
+</ul>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Stop_drugs_sign.jpg">
+
+</div>
+
+<div class="card" id="prevencion">
+
+<h2>Prevención</h2>
+
+<p>
+La educación y la información ayudan a prevenir el consumo de drogas.
+Hablar con familiares, amigos y profesionales puede marcar una gran diferencia.
+</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Drug_prevention_message.jpg">
+
+</div>
+
+<div class="card" id="comentarios">
+
+<h2>Comentarios</h2>
+
+<div class="comment-box">
+
+<textarea id="commentInput" placeholder="Escribe tu comentario..."></textarea>
+
+<br>
+
+<button onclick="addComment()">Publicar comentario</button>
+
+<div id="comments"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>Proyecto educativo sobre la prevención de drogas</p>
+</footer>
+
+<script>
+
+function addComment(){
+
+let input=document.getElementById("commentInput");
+let text=input.value;
+
+if(text.trim()!=""){
+
+let comment=document.createElement("div");
+comment.className="comment";
+comment.textContent=text;
+
+document.getElementById("comments").appendChild(comment);
+
+input.value="";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
